@@ -16,14 +16,17 @@ def render_text_as_image(text):
 
     return img
 
+# the text to be converted
+targetText = "Aniket1Pius"
+
 # Render the text "HELLO" as an image
-img = render_text_as_image("aniket29")
+img = render_text_as_image(targetText)
 
 # Display the image
 img.show()
 
 # to save image
-img.save('text.png')
+img.save(targetText+'.png')
 
 # later to open image
 # img = Image.open('text.png')
