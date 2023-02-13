@@ -3,7 +3,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 def render_text_as_image(text):
     # Create a blank image with a white background
-    img = Image.new('RGB', (200, 50), color='white')
+    img = Image.new('RGB', (200, 70), color='white')
 
     # Create a ImageDraw object to draw on the image
     draw = ImageDraw.Draw(img)
