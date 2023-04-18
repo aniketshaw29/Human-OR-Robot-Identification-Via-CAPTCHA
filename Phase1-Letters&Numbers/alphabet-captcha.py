@@ -3,12 +3,28 @@ import random
 #pip install Pillow
 from PIL import Image, ImageDraw, ImageFont
 
+
+
+
+
+
+
+
+
 # initializing size of string
 N = 4
 
 # generating random strings
 targetText = ''.join(random.choices(string.ascii_uppercase+string.ascii_lowercase+string.digits, k=N))
- 
+
+
+
+
+
+
+
+
+#converting Text to image 
 def render_text_as_image(text):
     # Create a blank image with a white background
     img = Image.new('RGB', (150,75), color='white')
@@ -30,8 +46,23 @@ img = render_text_as_image(targetText)
 # Display the image
 img.show()
 
+# initializing size of string
+N = 7
+ 
+# generating random strings
+res = ''.join(random.choices(string.ascii_uppercase +string.ascii_lowercase+
+                             string.digits, k=N))
+ 
+#var for random filename of img
+filename = str(res)
+
 # to save image
-img.save(f'D:/Documents/4_Projects/2_Uploaded_in_github/Human-OR-Robot-Identification-Via-CAPTCHA(python)/Phase2-MathProblem/{targetText}.jpg')
+img.save(f'D:/Documents/4_Projects/2_Uploaded_in_github/Human-OR-Robot-Identification-Via-CAPTCHA(python)/Phase1-Letters&Numbers/{filename}.jpg')
+
+
+
+
+
 
 
 #now check the user is giving right captcha or not
