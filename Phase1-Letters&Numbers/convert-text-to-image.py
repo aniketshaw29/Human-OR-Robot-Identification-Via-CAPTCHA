@@ -17,7 +17,7 @@ def render_text_as_image(text):
     return img
 
 # the text to be converted
-targetText = "Aniket1Pius"
+targetText = "AniketShaw"
 
 # Render the text "HELLO" as an image
 img = render_text_as_image(targetText)
@@ -26,7 +26,7 @@ img = render_text_as_image(targetText)
 img.show()
 
 # to save image
-img.save(f'D:/Documents/4_Projects/2_Uploaded_in_github/Human-OR-Robot-Identification-Via-CAPTCHA(python)/{targetText}.jpg')
+img.save(f'D:/Documents/4_Projects/2_Uploaded_in_github/Human-OR-Robot-Identification-Via-CAPTCHA(python)/Phase1-Letters&Numbers/{targetText}.jpg')
 
 # later to open image
 # img = Image.open('text.png')

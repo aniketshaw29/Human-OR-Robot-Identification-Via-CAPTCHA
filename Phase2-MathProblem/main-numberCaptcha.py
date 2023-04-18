@@ -31,7 +31,7 @@ img = render_text_as_image(targetText)
 img.show()
 
 # to save image
-img.save(f'D:/Documents/4_Projects/2_Uploaded_in_github/Human-OR-Robot-Identification-Via-CAPTCHA(python)/generatedNumberCaptcha/{targetText}.jpg')
+img.save(f'D:/Documents/4_Projects/2_Uploaded_in_github/Human-OR-Robot-Identification-Via-CAPTCHA(python)/Phase2-MathProblem/{targetText}.jpg')
 
 
 #now check the user is giving right captcha or not
